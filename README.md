@@ -14,6 +14,7 @@ merging,conflict resolution,and commit history manipulation.
 The repository intially contains the follow files:
 
 - readme.md
+- This is Github Example Project
 - Additional files may be added during the examination
 
 Each file must be properly tracked using Git
